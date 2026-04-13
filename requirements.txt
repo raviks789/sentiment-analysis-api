@@ -1,0 +1,4 @@
+fastapi==0.135.3
+pydantic==2.13.0
+Requests==2.33.1
+transformers==4.39.3
